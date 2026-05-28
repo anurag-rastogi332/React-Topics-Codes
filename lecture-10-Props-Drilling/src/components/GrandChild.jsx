@@ -1,0 +1,19 @@
+import React, { useContext } from 'react'
+import { UserContext } from '../context/UserContext'
+
+const GrandChild = () => {
+
+  const user = useContext(UserContext)
+
+  return (
+     <div>
+
+      <h1>GrandChild Component</h1>
+
+      <h2>User Name: {user}</h2>
+
+    </div>
+  )
+}
+
+export default GrandChild
